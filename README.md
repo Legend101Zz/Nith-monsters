@@ -68,3 +68,10 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Development log
+
+### 2022-12-25
+- Rework the retry ladder so the reported count matches the count actually performed.
+- Rewrite the log line so the same input no longer produces two different results.
+- Refactor the build step so a truncated input is rejected rather than silently accepted.
