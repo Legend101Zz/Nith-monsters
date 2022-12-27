@@ -75,3 +75,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Rework the retry ladder so the reported count matches the count actually performed.
 - Rewrite the log line so the same input no longer produces two different results.
 - Refactor the build step so a truncated input is rejected rather than silently accepted.
+
+### 2022-12-27
+- Unify the error message so a failure names the thing that actually failed.
+- Hoist the build step so the cost is paid once instead of once per page.
