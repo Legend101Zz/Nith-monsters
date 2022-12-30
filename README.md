@@ -79,3 +79,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2022-12-27
 - Unify the error message so a failure names the thing that actually failed.
 - Hoist the build step so the cost is paid once instead of once per page.
+
+### 2022-12-30
+- Harden the retry ladder so the slow path is only taken when it is needed.
+- Instrument the read path so the old behaviour stays reachable behind the same flag.
+- Validate the write path so the message is written once and read by everyone.
