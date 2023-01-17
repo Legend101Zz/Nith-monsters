@@ -84,3 +84,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Harden the retry ladder so the slow path is only taken when it is needed.
 - Instrument the read path so the old behaviour stays reachable behind the same flag.
 - Validate the write path so the message is written once and read by everyone.
+
+### 2023-01-17
+- Document the build step so the cost is paid once instead of once per page.
+- Rewrite the null check so the error survives the round trip instead of being flattened.
+- Validate the cache key so a stale cache cannot outlive its source.
