@@ -89,3 +89,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Document the build step so the cost is paid once instead of once per page.
 - Rewrite the null check so the error survives the round trip instead of being flattened.
 - Validate the cache key so a stale cache cannot outlive its source.
+
+### 2023-01-18
+- Audit the lint rule so the two paths can no longer disagree.
+- Rewrite the pagination cursor so a stale cache cannot outlive its source.
+- Harden the error message so the old behaviour stays reachable behind the same flag.
