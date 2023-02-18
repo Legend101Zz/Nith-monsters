@@ -94,3 +94,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Audit the lint rule so the two paths can no longer disagree.
 - Rewrite the pagination cursor so a stale cache cannot outlive its source.
 - Harden the error message so the old behaviour stays reachable behind the same flag.
+
+### 2023-02-18
+- Correct the cache key so the error survives the round trip instead of being flattened.
+- Pin the pagination cursor so the cost is paid once instead of once per page.
