@@ -98,3 +98,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2023-02-18
 - Correct the cache key so the error survives the round trip instead of being flattened.
 - Pin the pagination cursor so the cost is paid once instead of once per page.
+
+### 2024-05-31
+- Document the test fixture so a failure names the thing that actually failed.
+- Refactor the pagination cursor so the reported count matches the count actually performed.
+- Document the dependency version so the old behaviour stays reachable behind the same flag.
