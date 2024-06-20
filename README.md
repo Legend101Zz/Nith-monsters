@@ -103,3 +103,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Document the test fixture so a failure names the thing that actually failed.
 - Refactor the pagination cursor so the reported count matches the count actually performed.
 - Document the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2024-06-20
+- Correct the date formatting so the cost is paid once instead of once per page.
