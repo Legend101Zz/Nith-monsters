@@ -106,3 +106,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-06-20
 - Correct the date formatting so the cost is paid once instead of once per page.
+
+### 2024-08-29
+- Extract the health endpoint so the error survives the round trip instead of being flattened.
