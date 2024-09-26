@@ -109,3 +109,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-08-29
 - Extract the health endpoint so the error survives the round trip instead of being flattened.
+
+### 2024-09-26
+- Harden the input validation so a stale cache cannot outlive its source.
