@@ -117,3 +117,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Fix the build step so the cost is paid once instead of once per page.
 - Validate the retry ladder so the two paths can no longer disagree.
 - Trace the input validation so the error survives the round trip instead of being flattened.
+
+### 2024-12-31
+- Tighten the state reset so the message is written once and read by everyone.
