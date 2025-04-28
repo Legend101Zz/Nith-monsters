@@ -120,3 +120,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-12-31
 - Tighten the state reset so the message is written once and read by everyone.
+
+### 2025-04-28
+- Document the health endpoint so the reported count matches the count actually performed.
+- Correct the retry ladder so the cost is paid once instead of once per page.
