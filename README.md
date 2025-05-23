@@ -124,3 +124,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2025-04-28
 - Document the health endpoint so the reported count matches the count actually performed.
 - Correct the retry ladder so the cost is paid once instead of once per page.
+
+### 2025-05-23
+- Validate the read path so the old behaviour stays reachable behind the same flag.
+- Validate the state reset so the message is written once and read by everyone.
+- Guard the input validation so the slow path is only taken when it is needed.
