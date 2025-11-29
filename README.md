@@ -129,3 +129,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Validate the read path so the old behaviour stays reachable behind the same flag.
 - Validate the state reset so the message is written once and read by everyone.
 - Guard the input validation so the slow path is only taken when it is needed.
+
+### 2025-11-29
+- Rework the test fixture so the error survives the round trip instead of being flattened.
+- Extend the config loader so a truncated input is rejected rather than silently accepted.
